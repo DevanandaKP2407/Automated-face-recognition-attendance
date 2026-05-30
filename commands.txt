@@ -1,0 +1,179 @@
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub>  & 'c:\Users\nanda\AppData\Local\Programs\Python\Python313\python.exe' 'c:\Users\nanda\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\libs\debugpy\launcher' '51802' '--' 'C:\Users\nanda\OneDrive\Desktop\TinkerHub\hello.py' 
+Helllooooooo
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git init
+Initialized empty Git repository in C:/Users/nanda/OneDrive/Desktop/TinkerHub/.git/
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git remote add origin https://github.com/nay17011/Project1.git
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> ^C
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> 
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub>  c:; cd 'c:\Users\nanda\OneDrive\Desktop\TinkerHub'; & 'c:\Users\nanda\AppData\Local\Programs\Python\Python313\python.exe' 'c:\Users\nanda\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\libs\debugpy\launcher' '57902' '--' 'C:\Users\nanda\OneDrive\Desktop\TinkerHub\hello.py' 
+Helllooooooo
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git add .
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git git commit
+git: 'git' is not a git command. See 'git --help'.
+
+The most similar command is
+        init
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git git commit -m"First commit"
+git: 'git' is not a git command. See 'git --help'.
+
+The most similar command is
+        init
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git log
+fatal: your current branch 'master' does not have any commits yet
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git commit -m"First commit"    
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'nanda@MSI.(none)')
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git commit -m"First commit"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'nanda@MSI.(none)')
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git config --global user.email "nayanavenu006@gmail.com"
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git config --global user.name "nay17011" 
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git commit -m"First commit"
+[master (root-commit) 05367f8] First commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello.py
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git commit -m"First commit"
+On branch master
+nothing to commit, working tree clean
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git log
+commit 05367f87dc0d1ef47d772a209eaa950dbc35f6a0 (HEAD -> master)
+Author: nay17011 <nayanavenu006@gmail.com>
+Date:   Thu Feb 5 17:50:49 2026 +0530
+
+    First commit
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/nay17011/Project1.git'
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin main  
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/nay17011/Project1.git'
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push
+fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> ^C                    
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push --set-upstream origin master
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 230 bytes | 115.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/nay17011/Project1.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/nay17011/Project1.git'
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git log
+commit 05367f87dc0d1ef47d772a209eaa950dbc35f6a0 (HEAD -> master, origin/master)
+Author: nay17011 <nayanavenu006@gmail.com>
+Date:   Thu Feb 5 17:50:49 2026 +0530
+
+    First commit
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status    
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/nay17011/Project1.git'
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git log
+commit 05367f87dc0d1ef47d772a209eaa950dbc35f6a0 (HEAD -> master, origin/master)
+Author: nay17011 <nayanavenu006@gmail.com>
+Date:   Thu Feb 5 17:50:49 2026 +0530
+
+    First commit
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status
+Author: nay17011 <nayanavenu006@gmail.com>
+Date:   Thu Feb 5 17:50:49 2026 +0530
+
+    First commit
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status
+    First commit
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/nay17011/Project1.git'
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> git push origin master
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub> cd project1 
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1> git clone https://github.com/nay17011/Learn-Git-and-GitHub.git
+Cloning into 'Learn-Git-and-GitHub'...
+remote: Enumerating objects: 15, done.
+remote: Counting objects: 100% (15/15), done.
+remote: Compressing objects: 100% (9/9), done.
+remote: Total 15 (delta 1), reused 3 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (15/15), 5.61 KiB | 410.00 KiB/s, done.
+Resolving deltas: 100% (1/1), done.
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1> cd .\Learn-Git-and-GitHub\
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git add .
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git commit -m 
+error: switch `m' requires a value
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git commit "-m"
+error: switch `m' requires a value
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git commit -m "Hello"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git push
+Everything up-to-date
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git commit -am "Hello"
+[main dcb5ce4] Hello
+ 1 file changed, 1 insertion(+)
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub> git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 306 bytes | 153.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/nay17011/Learn-Git-and-GitHub.git
+   21120c1..dcb5ce4  main -> main
+PS C:\Users\nanda\OneDrive\Desktop\TinkerHub\project1\Learn-Git-and-GitHub>
