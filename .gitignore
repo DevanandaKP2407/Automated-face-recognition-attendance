@@ -1,6 +1,5 @@
 __pycache__
 my_env
-myenv
 *.db
 *.pyc
 .DS_Store
@@ -8,4 +7,3 @@ myenv
 *.log
 dataset/
 attendance.db
-my_env/

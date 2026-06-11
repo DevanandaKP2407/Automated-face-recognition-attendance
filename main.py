@@ -25,18 +25,17 @@ known_encodings = []
 dataset_path = "dataset"
 
 def load_image_encoding(img_path, student_name):
-    img = cv2.imread(img_path)
-    if img is None:
-        print(f"[!] Could not read image: {img_path}")
-        return
-    img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
-    encodings = face_recognition.face_encodings(img_rgb)
-    if encodings:
-        known_names.append(student_name)
-        known_encodings.append(encodings[0])
-        print(f"[+] Loaded: {student_name}")
-    else:
-        print(f"[!] No face found in: {img_path}")
+    try:
+        img = face_recognition.load_image_file(img_path)
+        encodings = face_recognition.face_encodings(img)
+        if encodings:
+            known_names.append(student_name)
+            known_encodings.append(encodings[0])
+            print(f"[+] Loaded: {student_name}")
+        else:
+            print(f"[!] No face found in: {img_path}")
+    except Exception as e:
+        print(f"[!] Error loading {img_path}: {e}")
 
 if os.path.exists(dataset_path):
     for entry in os.listdir(dataset_path):
